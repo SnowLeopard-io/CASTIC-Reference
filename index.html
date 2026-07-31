@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CASTIC Reference - 第40届全国青少年科技创新大赛参赛经验与训练资源">
+  <meta name="theme-color" content="#0A1628">
+  <title>CASTIC Reference</title>
+
+  <!-- ====== 共享样式 ====== -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/homepage.css">
+
+  <!-- ====== Google Fonts ====== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ====== 顶部导航栏（由 shared.js 统一注入） ====== -->
+  <div id="header-slot"></div>
+
+  <!-- ====== Hero 区域 ====== -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-bg-grid"></div>
+      <div class="hero-bg-glow"></div>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        第40届全国青少年科技创新大赛
+      </div>
+
+      <h1 class="hero-title">
+        CASTIC <br>
+        <span class="hero-title-em">Reference</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        基于往届选手真实参赛经验沉淀的系统化训练资源，
+        帮助你在现场任务中快速定位问题、高效决策、稳定发挥。
+      </p>
+
+      <div class="hero-actions">
+        <a href="knowledge-base.html" class="btn-primary">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+          </svg>
+          进入知识库
+        </a>
+        <button class="btn-secondary" onclick="document.getElementById('modules').scrollIntoView({behavior:'smooth'})">
+          了解更多
+        </button>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-value">11</div>
+          <div class="hero-stat-label">知识板块</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-value">27</div>
+          <div class="hero-stat-label">实战文档</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-value">全周期</div>
+          <div class="hero-stat-label">覆盖赛前到赛后</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== 模块区 ====== -->
+  <section id="modules" class="section-modules">
+    <div class="section-header">
+      <h2>平台模块</h2>
+      <p>系统化的训练资源，覆盖参赛全流程</p>
+    </div>
+
+    <div class="modules-grid">
+      <a class="module-card" href="knowledge-base.html">
+        <div class="module-card-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+          </svg>
+        </div>
+        <h3>知识库</h3>
+        <p>往届选手的实战经验总结，涵盖赛制解析、任务方法、技术专项、团队协作等 11 个知识板块。</p>
+        <div class="module-card-meta">
+          <span class="module-card-meta-badge">27 篇文档</span>
+          <span>持续更新</span>
+        </div>
+      </a>
+
+      <a class="module-card" href="question-bank.html">
+        <div class="module-card-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M9 11H5a2 2 0 00-2 2v7a2 2 0 002 2h14a2 2 0 002-2v-7a2 2 0 00-2-2h-4"/>
+            <path d="M9 11V7a3 3 0 016 0v4"/>
+          </svg>
+        </div>
+        <h3>赛题训练题库</h3>
+        <p>40 道模拟命题，覆盖团队赛（环境科学、物联网、数据分析）与个人赛（编程算法、物理实验、化学分析、生物实验）。</p>
+        <div class="module-card-meta">
+          <span class="module-card-meta-badge">40 道命题</span>
+          <span>团队赛 + 个人赛</span>
+        </div>
+      </a>
+
+      <a class="module-card" href="templates.html">
+        <div class="module-card-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+        </div>
+        <h3>模板下载</h3>
+        <p>免费提供 8 个 PPT 汇报模板和 4 个 Word 简历模板，涵盖物理、生化、科技等风格。</p>
+        <div class="module-card-meta">
+          <span class="module-card-meta-badge">12 个模板</span>
+          <span>免费下载</span>
+        </div>
+      </a>
+
+      <div class="module-card" style="cursor:default;">
+        <div class="module-card-icon" style="background:var(--color-accent-bg);color:var(--color-accent-strong);">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 2a7 7 0 017 7c0 2.5-1 4.5-2.5 6l.5 3.5-3.5-1.5L12 20l-1.5-3L7 18.5 7.5 15C6 13.5 5 11.5 5 9a7 7 0 017-7z"/>
+            <circle cx="9" cy="10" r="1" fill="currentColor"/>
+            <circle cx="15" cy="10" r="1" fill="currentColor"/>
+            <path d="M10 13c.5.5 1.5 1 2 1s1.5-.5 2-1"/>
+          </svg>
+        </div>
+        <h3>AI 助手</h3>
+        <p>内置 AI 助手模块（知识库与题库页面右侧），自动注入当前文档上下文，支持流式对话，随时解答你的疑问。</p>
+        <div class="module-card-meta">
+          <span class="module-card-meta-badge">Moark AI</span>
+          <span>进入知识库/题库体验</span>
+        </div>
+      </div>
+
+      <a class="module-card" href="https://github.com/SnowLeopard-io/CASTIC-Reference" target="_blank" rel="noopener noreferrer">
+        <div class="module-card-icon" style="background:rgba(36,41,46,0.08);color:var(--color-text);">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+        </div>
+        <h3>开源仓库</h3>
+        <p>本项目完全开源，欢迎 Star、Fork 和贡献。查看源码、提交 Issue 或参与改进，一起帮助更多参赛选手。</p>
+        <div class="module-card-meta">
+          <span class="module-card-meta-badge">GitHub</span>
+          <span>SnowLeopard-io/CASTIC-Reference</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ====== 页脚 ====== -->
+  <footer class="site-footer">
+    <p>CASTIC Reference · 第40届全国青少年科技创新大赛参赛经验总结与训练平台</p>
+  </footer>
+
+  <!-- ====== 脚本 ====== -->
+  <script src="js/shared.js"></script>
+</body>
+</html>
